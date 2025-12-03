@@ -35,8 +35,8 @@ export default () => {
         'status is 200 or 202': (r) => r.status === 200 || r.status === 202,
     });
 
-    if (!checkRes) {
-        console.error(`FALHA | Status: ${res.status} | Erro: ${res.body}`);
-    }
+    //if (!checkRes) {
+    //    console.error(`FALHA | Status: ${res.status} | Erro: ${res.body}`);
+    //}
     sleep(1)
 }
