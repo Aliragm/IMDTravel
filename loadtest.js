@@ -28,14 +28,11 @@ export default () => {
     };
 
     const res = http.post(url, payload, params);
-    // Verificação
     const checkRes = check(res, {
         'status is 200 or 202': (r) => r.status === 200 || r.status === 202,
     });
 
-    // DEBUG: Se falhar, imprime o erro no terminal (apenas nas primeiras vezes para não floodar)
     if (!checkRes) {
-        // Imprime o status code e o corpo da resposta para sabermos o motivo
         console.error(`FALHA | Status: ${res.status} | Erro: ${res.body}`);
     }
     sleep(1)
