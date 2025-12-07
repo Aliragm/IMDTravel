@@ -3,14 +3,14 @@ import http from 'k6/http'
 
 export const options = {
     stages: [
-        { duration: '15s', target: 150},
-        { duration: '15s', target: 150},
-        { duration: '15s', target: 300},
+        { duration: '15s', target: 500},
         { duration: '15s', target: 500},
         { duration: '15s', target: 1000},
         { duration: '15s', target: 1000},
-        { duration: '15s', target: 2000},
-        { duration: '30s', target: 2000},
+        { duration: '15s', target: 2500},
+        { duration: '15s', target: 2500},
+        { duration: '15s', target: 5000},
+        { duration: '30s', target: 5000},
         { duration: '30s', target: 0}
     ]
 }
